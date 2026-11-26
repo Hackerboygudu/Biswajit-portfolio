@@ -1,0 +1,572 @@
+<!-- ============================================
+    CUSTOMIZATION QUICK REFERENCE GUIDE
+    ============================================ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customization Guide - Data Science Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #667eea;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f5f7fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .file-location {
+            background: #e8eef7;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+
+        .find-replace {
+            background: #fff3e0;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            border-left: 4px solid #ff9800;
+        }
+
+        .find-replace strong {
+            color: #d84315;
+        }
+
+        .code-block {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .checklist li {
+            padding: 10px;
+            margin: 5px 0;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+        }
+
+        .checklist li:before {
+            content: "✓ ";
+            color: #4caf50;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .warning {
+            background: #ffebee;
+            border-left-color: #c62828;
+            color: #b71c1c;
+        }
+
+        .success {
+            background: #e8f5e9;
+            border-left-color: #2e7d32;
+            color: #1b5e20;
+        }
+
+        .tip-box {
+            background: #e3f2fd;
+            border-left: 4px solid #1976d2;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #667eea;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f5f7fa;
+        }
+
+        .color-preview {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .color-blue-professional { background: #2563eb; }
+        .color-blue-professional-secondary { background: #1e40af; }
+        .color-blue-professional-accent { background: #0ea5e9; }
+        .color-purple-modern { background: #a855f7; }
+        .color-purple-modern-secondary { background: #9333ea; }
+        .color-purple-modern-accent { background: #ec4899; }
+        .color-green-tech { background: #10b981; }
+        .color-green-tech-secondary { background: #059669; }
+        .color-green-tech-accent { background: #14b8a6; }
+        .color-red-dynamic { background: #ef4444; }
+        .color-red-dynamic-secondary { background: #dc2626; }
+        .color-red-dynamic-accent { background: #f97316; }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+        }
+
+        .step-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Portfolio Customization Guide</h1>
+
+        <h2>📋 Quick Customization Checklist</h2>
+        <ul class="checklist">
+            <li>Add your profile photo (profile.jpg)</li>
+            <li>Replace "Biswajit" with your name</li>
+            <li>Update email address</li>
+            <li>Update phone number</li>
+            <li>Update location</li>
+            <li>Customize about section</li>
+            <li>Update skills with your expertise</li>
+            <li>Add your actual projects</li>
+            <li>Update social media links</li>
+            <li>Choose color scheme (optional)</li>
+        </ul>
+
+        <div class="section success">
+            <h3>✨ Your Portfolio Includes:</h3>
+            <p><strong>Animations:</strong> Floating photo effect, fade-in text, sliding cards, hover effects</p>
+            <p><strong>Sections:</strong> Hero, About, Skills, Projects, Contact</p>
+            <p><strong>Features:</strong> Responsive design, smooth scroll, mobile menu, social links</p>
+        </div>
+
+        <h2>1. 📸 Add Your Profile Photo</h2>
+        <div class="section">
+            <h3><span class="step-number">1</span>File Location & Setup</h3>
+            <p>Place your professional photo in the portfolio folder with this filename:</p>
+            <div class="file-location">profile.jpg</div>
+            
+            <h3><span class="step-number">2</span>Photo Requirements</h3>
+            <table>
+                <tr>
+                    <th>Aspect</th>
+                    <th>Requirement</th>
+                </tr>
+                <tr>
+                    <td>Format</td>
+                    <td>JPG, PNG, or WEBP</td>
+                </tr>
+                <tr>
+                    <td>Size</td>
+                    <td>400x450px minimum</td>
+                </tr>
+                <tr>
+                    <td>File Size</td>
+                    <td>Under 500KB recommended</td>
+                </tr>
+                <tr>
+                    <td>Background</td>
+                    <td>Professional, neutral</td>
+                </tr>
+            </table>
+
+            <div class="tip-box">
+                <strong>💡 Tip:</strong> Use portrait-oriented photos (taller than wide) for best results. Keep it professional and high-quality!
+            </div>
+        </div>
+
+        <h2>2. 🔤 Update Your Name</h2>
+        <div class="section">
+            <h3>Find and Replace "Biswajit" with Your Name</h3>
+            <p>Open <strong>index.html</strong> with a text editor and use Find & Replace (Ctrl+H):</p>
+            
+            <div class="find-replace">
+                <strong>Find:</strong> Biswajit<br>
+                <strong>Replace with:</strong> Your Name<br>
+                <strong>Replace All</strong>
+            </div>
+
+            <p>Key locations to verify:</p>
+            <ul class="checklist">
+                <li>Page title (&lt;title&gt;)</li>
+                <li>Main heading (H1)</li>
+                <li>Logo text</li>
+                <li>Social profiles alt text</li>
+                <li>Footer copyright</li>
+            </ul>
+        </div>
+
+        <h2>3. 📧 Contact Information</h2>
+        <div class="section">
+            <h3>File: index.html (Contact Section)</h3>
+            
+            <h4>Email Address</h4>
+            <div class="find-replace">
+                <strong>Find:</strong> biswajit@example.com<br>
+                <strong>Replace with:</strong> your-email@example.com
+            </div>
+
+            <h4>Phone Number</h4>
+            <div class="find-replace">
+                <strong>Find:</strong> +91 98765 43210<br>
+                <strong>Replace with:</strong> Your actual number
+            </div>
+
+            <h4>Location</h4>
+            <div class="find-replace">
+                <strong>Find:</strong> India<br>
+                <strong>Replace with:</strong> Your city/country
+            </div>
+        </div>
+
+        <h2>4. 💼 About Section</h2>
+        <div class="section">
+            <h3>File: index.html (About Section)</h3>
+            <p>Find the &lt;about&gt; section and update:</p>
+            <ul class="checklist">
+                <li>Paragraph 1: Your background and goals</li>
+                <li>Paragraph 2: Your experience and expertise</li>
+                <li>Statistics: Your actual numbers (10+ projects, 3+ years, etc.)</li>
+            </ul>
+
+            <div class="tip-box">
+                <strong>💡 Pro Tip:</strong> Keep descriptions concise and quantifiable. Use numbers to highlight achievements!
+            </div>
+        </div>
+
+        <h2>5. 🎯 Skills Section</h2>
+        <div class="section">
+            <h3>File: index.html (Skills Section)</h3>
+            <p>Update each skill category with your actual expertise:</p>
+
+            <h4>Example Structure:</h4>
+            <div class="code-block">
+&lt;div class="skill-category"&gt;
+    &lt;h3&gt;Your Category&lt;/h3&gt;
+    &lt;div class="skill-list"&gt;
+        &lt;span class="skill-tag"&gt;Skill 1&lt;/span&gt;
+        &lt;span class="skill-tag"&gt;Skill 2&lt;/span&gt;
+        &lt;span class="skill-tag"&gt;Skill 3&lt;/span&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+            </div>
+
+            <h4>Current Categories:</h4>
+            <ol>
+                <li><strong>Programming Languages</strong> - Python, SQL, R, Java, etc.</li>
+                <li><strong>ML & AI Libraries</strong> - Scikit-learn, TensorFlow, PyTorch, etc.</li>
+                <li><strong>Data Visualization</strong> - Matplotlib, Seaborn, Plotly, etc.</li>
+                <li><strong>Tools & Platforms</strong> - Jupyter, Git, AWS, Docker, etc.</li>
+                <li><strong>Web Development</strong> - HTML/CSS, JavaScript, Flask, Django, etc.</li>
+                <li><strong>Databases</strong> - MySQL, PostgreSQL, MongoDB, Redis, etc.</li>
+            </ol>
+
+            <div class="tip-box">
+                <strong>💡 Tip:</strong> Only list skills you're confident about. Employers often ask technical questions!
+            </div>
+        </div>
+
+        <h2>6. 🚀 Projects Section</h2>
+        <div class="section">
+            <h3>File: index.html (Projects Section)</h3>
+            <p>Replace the 6 sample projects with your real work:</p>
+
+            <h4>For Each Project Update:</h4>
+            <ul class="checklist">
+                <li>Project title</li>
+                <li>Project description (1-2 sentences with results)</li>
+                <li>Technology tags</li>
+                <li>Project link (GitHub, Kaggle, or portfolio link)</li>
+            </ul>
+
+            <h4>Example Project Card:</h4>
+            <div class="code-block">
+&lt;div class="project-card"&gt;
+    &lt;div class="project-image" style="background: linear-gradient(...)"&gt;
+    &lt;/div&gt;
+    &lt;div class="project-content"&gt;
+        &lt;h3&gt;Your Project Title&lt;/h3&gt;
+        &lt;p&gt;Detailed description with metrics/results&lt;/p&gt;
+        &lt;div class="project-tags"&gt;
+            &lt;span&gt;Technology 1&lt;/span&gt;
+            &lt;span&gt;Technology 2&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;a href="#" class="project-link"&gt;View Project&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Pro Tip:</strong> Include metrics (accuracy %, performance improvement, etc.) in descriptions. Add actual GitHub/Kaggle links!
+            </div>
+        </div>
+
+        <h2>7. 🌐 Social Media Links</h2>
+        <div class="section">
+            <h3>File: index.html (Contact Section - Social Links)</h3>
+            <p>Update the social media URLs:</p>
+
+            <div class="find-replace">
+                <strong>LinkedIn:</strong> href="#" → href="https://linkedin.com/in/yourprofile"<br>
+                <strong>GitHub:</strong> href="#" → href="https://github.com/yourprofile"<br>
+                <strong>Twitter:</strong> href="#" → href="https://twitter.com/yourprofile"<br>
+                <strong>Email:</strong> Already configured above
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Remember:</strong> Ensure your social profiles are complete and professional!
+            </div>
+        </div>
+
+        <h2>8. 🎨 Customize Colors (Optional)</h2>
+        <div class="section">
+            <h3>File: styles.css (Top of file)</h3>
+            <p>Find the `:root` CSS variables section and modify:</p>
+
+            <div class="code-block">
+:root {
+    --primary-color: #667eea;      /* Main color */
+    --secondary-color: #764ba2;    /* Secondary color */
+    --accent-color: #f093fb;       /* Accent color */
+    /* Other variables... */
+}
+            </div>
+
+            <h4>Popular Color Combinations:</h4>
+            <table>
+                <tr>
+                    <th>Theme</th>
+                    <th>Primary</th>
+                    <th>Secondary</th>
+                    <th>Accent</th>
+                </tr>
+                <tr>
+                    <td>Blue Professional</td>
+                    <td><span class="color-preview color-blue-professional"></span>#2563eb</td>
+                    <td><span class="color-preview color-blue-professional-secondary"></span>#1e40af</td>
+                    <td><span class="color-preview color-blue-professional-accent"></span>#0ea5e9</td>
+                </tr>
+                <tr>
+                    <td>Purple Modern</td>
+                    <td><span class="color-preview color-purple-modern"></span>#a855f7</td>
+                    <td><span class="color-preview color-purple-modern-secondary"></span>#9333ea</td>
+                    <td><span class="color-preview color-purple-modern-accent"></span>#ec4899</td>
+                </tr>
+                <tr>
+                    <td>Green Tech</td>
+                    <td><span class="color-preview color-green-tech"></span>#10b981</td>
+                    <td><span class="color-preview color-green-tech-secondary"></span>#059669</td>
+                    <td><span class="color-preview color-green-tech-accent"></span>#14b8a6</td>
+                </tr>
+                <tr>
+                    <td>Red Dynamic</td>
+                    <td><span class="color-preview color-red-dynamic"></span>#ef4444</td>
+                    <td><span class="color-preview color-red-dynamic-secondary"></span>#dc2626</td>
+                    <td><span class="color-preview color-red-dynamic-accent"></span>#f97316</td>
+                </tr>
+            </table>
+
+            <div class="tip-box">
+                <strong>💡 Tool:</strong> Use coolors.co or color.adobe.com to generate color palettes!
+            </div>
+        </div>
+
+        <h2>9. ⚙️ Advanced Customization</h2>
+        <div class="section">
+            <h3>Animation Speed</h3>
+            <p>Change animation duration in <strong>styles.css</strong>:</p>
+            <div class="code-block">
+/* Find and modify (value is in seconds) */
+animation: photoFloat 3s ease-in-out infinite;
+/* Change 3s to 2s (faster) or 5s (slower) */
+            </div>
+
+            <h3>Font Changes</h3>
+            <p>In <strong>styles.css</strong>, modify the font-family:</p>
+            <div class="code-block">
+body {
+    font-family: 'Your Font', sans-serif;
+    /* Popular: 'Poppins', 'Inter', 'Roboto', etc. */
+}
+            </div>
+
+            <h3>Section Padding</h3>
+            <p>Adjust spacing between sections in <strong>styles.css</strong>:</p>
+            <div class="code-block">
+section {
+    padding: 100px 0;  /* Change to 50px, 75px, etc. */
+}
+            </div>
+        </div>
+
+        <h2>10. 🚀 Deployment</h2>
+        <div class="section">
+            <h3>Local Testing</h3>
+            <div class="code-block">
+# Python 3
+python -m http.server 8000
+
+# Then open: http://localhost:8000
+            </div>
+
+            <h3>Deploy to GitHub Pages</h3>
+            <div class="code-block">
+1. Create GitHub repository
+2. Push all files
+3. Go to Settings → Pages
+4. Select main branch
+5. Your site is live! 🎉
+            </div>
+
+            <h3>Deploy to Netlify</h3>
+            <p>Simply drag & drop your portfolio folder to Netlify.com</p>
+
+            <div class="tip-box">
+                <strong>💡 Domain:</strong> Consider buying a custom domain for professional appearance!
+            </div>
+        </div>
+
+        <h2>⚠️ Common Issues & Solutions</h2>
+        <div class="section warning">
+            <h3>Photo Not Showing?</h3>
+            <ul class="checklist">
+                <li>Filename must be exactly "profile.jpg" (case-sensitive on Mac/Linux)</li>
+                <li>Photo must be in same directory as index.html</li>
+                <li>Try clearing browser cache (Ctrl+Shift+Delete)</li>
+                <li>Check file exists and isn't corrupted</li>
+            </ul>
+
+            <h3>Styles Not Loading?</h3>
+            <ul class="checklist">
+                <li>Ensure styles.css is in same directory</li>
+                <li>Clear browser cache</li>
+                <li>Check for typos in file names</li>
+                <li>Use a web server (not file://)</li>
+            </ul>
+
+            <h3>Animations Stuttering?</h3>
+            <ul class="checklist">
+                <li>Update your browser</li>
+                <li>Check hardware acceleration settings</li>
+                <li>Optimize image file sizes</li>
+                <li>Close other heavy applications</li>
+            </ul>
+        </div>
+
+        <h2>📚 Final Checklist Before Launch</h2>
+        <ul class="checklist">
+            <li>Profile photo added and looks good</li>
+            <li>Name updated throughout</li>
+            <li>Contact info correct (email, phone, location)</li>
+            <li>About section matches your experience</li>
+            <li>Skills list reflects your expertise</li>
+            <li>Real projects added with links</li>
+            <li>Social media links are correct</li>
+            <li>All text is spell-checked</li>
+            <li>Tested on mobile devices</li>
+            <li>Tested in different browsers</li>
+            <li>All links work and open correctly</li>
+            <li>Deploy to live server</li>
+        </ul>
+
+        <footer>
+            <p>🎓 <strong>Good luck with your data science journey!</strong></p>
+            <p>Last updated: 2024 | Created with ❤️ for students</p>
+        </footer>
+    </div>
+</body>
+</html>
